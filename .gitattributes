@@ -1,0 +1,5 @@
+# Git LFS で扱う大きなファイル (どのサブフォルダにあっても対象になる)
+# Large files stored with Git LFS (matched in every subfolder)
+result_3d* filter=lfs diff=lfs merge=lfs -text
+magresult_3d* filter=lfs diff=lfs merge=lfs -text
+grid3d filter=lfs diff=lfs merge=lfs -text
